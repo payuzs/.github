@@ -27,4 +27,5 @@ O'zbekistondagi to'lov va bank API'lari keng imkoniyatlarga ega, biroq rasmiy hu
 Yangi to'lov provayderlari integratsiyasi, boshqa dasturlash tillari uchun SDK'lar, hujjatlar, misollar va tarjimalar bo'yicha barcha hissalar mamnuniyat bilan qabul qilinadi.
 
 - [Hissa qo'shish qo'llanmasi](../CONTRIBUTING-UZ.md) ([English](../CONTRIBUTING.md) · [Русский](../CONTRIBUTING-RU.md))
-- Xavfsizlik bo'yicha zaifliklarni [Xavfsizlik siyosati](../SECURITY.md) orqali yopiq tarzda xabar qiling
+- [Axloq kodeksi](../CODE_OF_CONDUCT-UZ.md) ([English](../CODE_OF_CONDUCT.md) · [Русский](../CODE_OF_CONDUCT-RU.md))
+- Xavfsizlik bo'yicha zaifliklarni [Xavfsizlik siyosati](../SECURITY-UZ.md) ([English](../SECURITY.md) · [Русский](../SECURITY-RU.md)) orqali yopiq tarzda xabar qiling

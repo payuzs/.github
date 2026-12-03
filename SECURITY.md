@@ -1,3 +1,5 @@
+[English](SECURITY.md) | [O'zbekcha](SECURITY-UZ.md) | [Русский](SECURITY-RU.md)
+
 # Security Policy
 
 Because `payuzs` libraries handle payment flows, webhook signature verification, and Banking-as-a-Service (BaaS) integrations, security issues must be handled responsibly.

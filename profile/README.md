@@ -27,4 +27,5 @@ All public documentation across `payuzs` is maintained in three languages:
 Contributions are welcome — from new payment provider integrations and language SDKs to documentation, examples, and translations.
 
 - Read the [Contributing Guide](../CONTRIBUTING.md) ([O'zbekcha](../CONTRIBUTING-UZ.md) · [Русский](../CONTRIBUTING-RU.md))
-- Report security issues privately via our [Security Policy](../SECURITY.md)
+- Follow our [Code of Conduct](../CODE_OF_CONDUCT.md) ([O'zbekcha](../CODE_OF_CONDUCT-UZ.md) · [Русский](../CODE_OF_CONDUCT-RU.md))
+- Report security issues privately via our [Security Policy](../SECURITY.md) ([O'zbekcha](../SECURITY-UZ.md) · [Русский](../SECURITY-RU.md))
