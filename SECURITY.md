@@ -6,7 +6,7 @@ Because `payuzs` libraries handle payment flows, webhook signature verification,
 
 **Please do not report security vulnerabilities through public GitHub issues, discussions, or pull requests.**
 
-Instead, please report them privately using GitHub's **Private Vulnerability Reporting** ("Security" tab -> "Advisories" -> "Report a vulnerability") on the affected repository, or contact the maintainer directly via GitHub (`@NozimbekUralov`).
+Instead, please report them privately using GitHub's **Private Vulnerability Reporting** ("Security" tab -> "Advisories" -> "Report a vulnerability") on the affected repository, or by emailing the maintainer directly at [nozimurolov1@gmail.com](mailto:nozimurolov1@gmail.com).
 
 When reporting an issue, please include:
 
