@@ -27,4 +27,5 @@
 Мы рады любому вкладу: интеграциям новых платёжных провайдеров, SDK для новых языков, документации, примерам и переводам.
 
 - Прочитайте [руководство контрибьютора](../CONTRIBUTING-RU.md) ([English](../CONTRIBUTING.md) · [O'zbekcha](../CONTRIBUTING-UZ.md))
-- Сообщайте об уязвимостях приватно согласно [политике безопасности](../SECURITY.md)
+- Соблюдайте [кодекс поведения](../CODE_OF_CONDUCT-RU.md) ([English](../CODE_OF_CONDUCT.md) · [O'zbekcha](../CODE_OF_CONDUCT-UZ.md))
+- Сообщайте об уязвимостях приватно согласно [политике безопасности](../SECURITY-RU.md) ([English](../SECURITY.md) · [O'zbekcha](../SECURITY-UZ.md))

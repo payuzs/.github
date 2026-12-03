@@ -1,3 +1,5 @@
+[English](CODE_OF_CONDUCT.md) | [O'zbekcha](CODE_OF_CONDUCT-UZ.md) | [Русский](CODE_OF_CONDUCT-RU.md)
+
 # Contributor Covenant Code of Conduct
 
 ## Our Pledge
