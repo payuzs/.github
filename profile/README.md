@@ -1,12 +1,30 @@
-## Hi there 👋
+[English](README.md) | [O'zbekcha](README-UZ.md) | [Русский](README-RU.md)
 
-<!--
+# payuzs
 
-**Here are some ideas to get you started:**
+**Open-source payment & Banking-as-a-Service (BaaS) SDKs and unified developer documentation for Uzbekistan.**
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+Uzbekistan's payment and banking APIs are powerful, yet official documentation is often scattered across PDFs, portals, and provider-specific formats with few maintained language or framework libraries. **payuzs** brings them together under consistent, type-safe SDKs, webhook helpers, and unified documentation.
+
+## Repositories
+
+| Repository | Purpose |
+| --- | --- |
+| [`payuzs/payuzs`](https://github.com/payuzs/payuzs) | Unified TypeScript/JavaScript SDK monorepo (`@payuzs/sdk`, `@payuzs/core`, `@payuzs/click`) and framework examples (Express, Hono) |
+| [`payuzs/payuzs.github.io`](https://github.com/payuzs/payuzs.github.io) | Unified developer documentation site (`en` / `uz` / `ru`) |
+| [`payuzs/.github`](https://github.com/payuzs/.github) | Organization profile and shared contributor guidelines |
+
+## Documentation Languages
+
+All public documentation across `payuzs` is maintained in three languages:
+
+- **English (default):** `README.md`
+- **Uzbek:** `README-UZ.md`
+- **Russian:** `README-RU.md`
+
+## Contributing
+
+Contributions are welcome — from new payment provider integrations and language SDKs to documentation, examples, and translations.
+
+- Read the [Contributing Guide](../CONTRIBUTING.md) ([O'zbekcha](../CONTRIBUTING-UZ.md) · [Русский](../CONTRIBUTING-RU.md))
+- Report security issues privately via our [Security Policy](../SECURITY.md)

@@ -1,0 +1,44 @@
+name: Provider / BaaS Integration Request
+description: Request support or unified docs for an Uzbek payment provider or BaaS API
+title: "[Provider]: "
+labels: ["provider-request"]
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider / Bank Name
+      placeholder: e.g., Payme, Uzum Bank, Paynet, Octobank
+    validations:
+      required: true
+  - type: input
+    id: docs_url
+    attributes:
+      label: Official Documentation URL
+      placeholder: https://...
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Payment Gateway (Checkout / Merchant API)
+        - Banking-as-a-Service (BaaS / Open Banking)
+        - Card Processing (Uzcard / Humo)
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Scope & Key Endpoints
+      description: What workflows are needed (checkout URL, webhooks, payouts, status checks, etc.) and is a sandbox available?
+    validations:
+      required: true
+  - type: checkboxes
+    id: willingness
+    attributes:
+      label: Contribution
+      options:
+        - label: I can help implement or test this integration (with mocked payloads)
+        - label: I can help write or translate docs (en / uz / ru)
