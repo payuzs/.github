@@ -1,0 +1,31 @@
+name: Bug Report
+description: Report a bug in a payuzs SDK, example, or documentation
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: package
+    attributes:
+      label: Package or Repository
+      placeholder: e.g., @payuzs/click, @payuzs/sdk, payuzs.github.io
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Clear description of the bug and expected behavior. Never include real merchant secrets or tokens.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal Reproduction
+      description: Code snippet or steps to reproduce using fake/dummy values.
+    validations:
+      required: false
+  - type: input
+    id: runtime
+    attributes:
+      label: Runtime & Version
+      placeholder: e.g., Node 22 / Bun 1.x / Express 5 / Hono 4
