@@ -20,7 +20,7 @@ Hamjamiyatimiz uchun ijobiy muhit yaratishga yordam beradigan xatti-harakatlar m
 
 Nomaqbul xatti-harakatlar misollari:
 
-- Jinsiy mazmundagi til yoki tasvirlardan foydalanish va har qanday turdagi jinsiy e'tibor yoki ta'qiblar
+- Jinsiy mazmundagi til yoki tasvirlardan foydalanish va har qanday turdagi istalmagan jinsiy e'tibor yoki ta'qiblar
 - Trolling, haqoratomuz yoki kamsituvchi izohlar va shaxsiy yoki siyosiy hujumlar
 - Ommaviy yoki shaxsiy ta'qib
 - Boshqalarning shaxsiy ma'lumotlarini, masalan, jismoniy yoki elektron pochta manzilini ularning aniq ruxsatisiz e'lon qilish
